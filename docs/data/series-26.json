@@ -1197,7 +1197,7 @@
     "title": "Study on enhancements to IMS Data Channel",
     "withdrawn": false,
     "link": "https://www.3gpp.org/dynareport/26814.htm",
-    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/26_series/26.814/26814-040.zip"
+    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/26_series/26.814/26814-050.zip"
   },
   {
     "type": "TR",
@@ -1261,7 +1261,7 @@
     "title": "Study on QUIC-based media delivery solutions for real-time communication",
     "withdrawn": false,
     "link": "https://www.3gpp.org/dynareport/26836.htm",
-    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/26_series/26.836/26836-051.zip"
+    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/26_series/26.836/26836-060.zip"
   },
   {
     "type": "TR",
@@ -1437,7 +1437,7 @@
     "title": "Study on advanced image formats",
     "withdrawn": false,
     "link": "https://www.3gpp.org/dynareport/26892.htm",
-    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/26_series/26.892/26892-110.zip"
+    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/26_series/26.892/26892-111.zip"
   },
   {
     "type": "TR",
