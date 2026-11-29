@@ -13,7 +13,7 @@
     "title": "3G Security; Specification of the 3GPP confidentiality and integrity algorithms; Document 1: f8 and f9 specification",
     "withdrawn": false,
     "link": "https://www.3gpp.org/dynareport/35201.htm",
-    "ftp_latest": null
+    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/35_series/35.201/35201-j00.zip"
   },
   {
     "type": "TS",
@@ -197,7 +197,7 @@
     "title": "Specification of the Snow 5G based 256-bits algorithm set: specification of the 256-NEA4 encryption, the 256-NIA4 integrity, and the 256-NCA4 authenticated encryption algorithm for 5G; Document 1: algorithm specification",
     "withdrawn": false,
     "link": "https://www.3gpp.org/dynareport/35240.htm",
-    "ftp_latest": null
+    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/35_series/35.240/35240-k10.zip"
   },
   {
     "type": "TS",
@@ -237,7 +237,7 @@
     "title": "Specification of the AES based 256-bits algorithm set: Specification of the 256-NEA5 encryption, the 256-NIA5 integrity, and the 256-NCA5 authenticated encryption algorithm for 5G; Document 3: design conformance test data",
     "withdrawn": false,
     "link": "https://www.3gpp.org/dynareport/35245.htm",
-    "ftp_latest": null
+    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/35_series/35.245/35245-k00.zip"
   },
   {
     "type": "TS",
@@ -293,7 +293,7 @@
     "title": "Specification of the 3GPP Confidentiality and Integrity Algorithms EEA3 & EIA3; Document 4: Design and Evaluation Report",
     "withdrawn": false,
     "link": "https://www.3gpp.org/dynareport/35924.htm",
-    "ftp_latest": null
+    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/35_series/35.924/35924-j00.zip"
   },
   {
     "type": "TR",
@@ -301,7 +301,7 @@
     "title": "Specification of the TUAK algorithm set: A second example algorithm set for the 3GPP authentication and key generation functions f1, f1*, f2, f3, f4, f5 and f5*; Document 4: Report on the design and evaluation",
     "withdrawn": false,
     "link": "https://www.3gpp.org/dynareport/35934.htm",
-    "ftp_latest": null
+    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/35_series/35.934/35934-j00.zip"
   },
   {
     "type": "TR",
@@ -309,7 +309,7 @@
     "title": "Specification of the TUAK algorithm set: A second example algorithm set for the 3GPP authentication and key generation functions f1, f1*, f2, f3, f4, f5 and f5*; Document 5: Performance evaluation",
     "withdrawn": false,
     "link": "https://www.3gpp.org/dynareport/35935.htm",
-    "ftp_latest": null
+    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/35_series/35.935/35935-j00.zip"
   },
   {
     "type": "TR",

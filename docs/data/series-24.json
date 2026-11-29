@@ -453,7 +453,7 @@
     "title": "IP multimedia call control protocol based on binary-encoded signalling",
     "withdrawn": false,
     "link": "https://www.3gpp.org/dynareport/24230.htm",
-    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/24_series/24.230/24230-030.zip"
+    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/24_series/24.230/24230-100.zip"
   },
   {
     "type": "TS",
@@ -1589,7 +1589,7 @@
     "title": "Study on the Protocol Enhancements for Emergency Call Robustness",
     "withdrawn": false,
     "link": "https://www.3gpp.org/dynareport/24804.htm",
-    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/24_series/24.804/24804-020.zip"
+    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/24_series/24.804/24804-100.zip"
   },
   {
     "type": "TR",
@@ -1661,7 +1661,7 @@
     "title": "Study on NAS protocol for 6G System",
     "withdrawn": false,
     "link": "https://www.3gpp.org/dynareport/24860.htm",
-    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/24_series/24.860/24860-040.zip"
+    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/24_series/24.860/24860-050.zip"
   },
   {
     "type": "TR",
@@ -1669,7 +1669,7 @@
     "title": "Study on Miscellaneous functions and services for 6G System",
     "withdrawn": false,
     "link": "https://www.3gpp.org/dynareport/24861.htm",
-    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/24_series/24.861/24861-030.zip"
+    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/24_series/24.861/24861-040.zip"
   },
   {
     "type": "TR",

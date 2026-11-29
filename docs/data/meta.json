@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22T09:17:01Z",
+  "updated_at": "2026-11-29T09:47:20Z",
   "series": [
     {
       "series": 21,
@@ -125,7 +125,7 @@
       "ts": 34,
       "tr": 7,
       "withdrawn": 3,
-      "ftp_found": 32
+      "ftp_found": 38
     },
     {
       "series": 36,
