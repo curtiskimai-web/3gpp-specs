@@ -1037,7 +1037,7 @@
     "title": "Protocols, network APIs and data types for application energy consumption information collection and reporting; Stage 3",
     "withdrawn": false,
     "link": "https://www.3gpp.org/dynareport/26527.htm",
-    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/26_series/26.527/26527-020.zip"
+    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/26_series/26.527/26527-100.zip"
   },
   {
     "type": "TS",
@@ -1061,7 +1061,7 @@
     "title": "Diverse audio Capturing System for UEs",
     "withdrawn": false,
     "link": "https://www.3gpp.org/dynareport/26533.htm",
-    "ftp_latest": null
+    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/26_series/26.533/26533-100.zip"
   },
   {
     "type": "TS",
@@ -1197,7 +1197,7 @@
     "title": "Study on enhancements to IMS Data Channel",
     "withdrawn": false,
     "link": "https://www.3gpp.org/dynareport/26814.htm",
-    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/26_series/26.814/26814-090.zip"
+    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/26_series/26.814/26814-100.zip"
   },
   {
     "type": "TR",
@@ -1229,7 +1229,7 @@
     "title": "Study on usage of dynamically changing traffic characteristics and enhanced QoS support in 5GS for media applications and services",
     "withdrawn": false,
     "link": "https://www.3gpp.org/dynareport/26823.htm",
-    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/26_series/26.823/26823-101.zip"
+    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/26_series/26.823/26823-200.zip"
   },
   {
     "type": "TR",
@@ -1261,7 +1261,7 @@
     "title": "Study on QUIC-based media delivery solutions for real-time communication",
     "withdrawn": false,
     "link": "https://www.3gpp.org/dynareport/26836.htm",
-    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/26_series/26.836/26836-060.zip"
+    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/26_series/26.836/26836-100.zip"
   },
   {
     "type": "TR",
@@ -1397,7 +1397,7 @@
     "title": "Study on Media Aspects for 6G System",
     "withdrawn": false,
     "link": "https://www.3gpp.org/dynareport/26870.htm",
-    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/26_series/26.870/26870-063.zip"
+    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/26_series/26.870/26870-071.zip"
   },
   {
     "type": "TR",
@@ -1437,7 +1437,7 @@
     "title": "Study on advanced image formats",
     "withdrawn": false,
     "link": "https://www.3gpp.org/dynareport/26892.htm",
-    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/26_series/26.892/26892-111.zip"
+    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/26_series/26.892/26892-200.zip"
   },
   {
     "type": "TR",
@@ -1709,7 +1709,7 @@
     "title": "Test platform for media delivery technologies",
     "withdrawn": false,
     "link": "https://www.3gpp.org/dynareport/26934.htm",
-    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/26_series/26.934/26934-050.zip"
+    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/26_series/26.934/26934-100.zip"
   },
   {
     "type": "TR",
@@ -1893,7 +1893,7 @@
     "title": "Study on 3D Gaussian splats for mobile",
     "withdrawn": false,
     "link": "https://www.3gpp.org/dynareport/26958.htm",
-    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/26_series/26.958/26958-050.zip"
+    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/26_series/26.958/26958-100.zip"
   },
   {
     "type": "TR",

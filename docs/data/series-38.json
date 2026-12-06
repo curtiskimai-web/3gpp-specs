@@ -1069,7 +1069,7 @@
     "title": "NR; SBFD (Subband Full Duplex) BS to SBFD BS adjacent channel co-existence",
     "withdrawn": false,
     "link": "https://www.3gpp.org/dynareport/38748.htm",
-    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.748/38748-020.zip"
+    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.748/38748-100.zip"
   },
   {
     "type": "TR",
@@ -1125,7 +1125,7 @@
     "title": "Study on 6G Radio RAN1 aspects",
     "withdrawn": false,
     "link": "https://www.3gpp.org/dynareport/38760-1.htm",
-    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.760-1/38760-1-080.zip"
+    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.760-1/38760-1-090.zip"
   },
   {
     "type": "TR",
