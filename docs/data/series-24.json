@@ -593,6 +593,14 @@
   },
   {
     "type": "TS",
+    "no": "24.284",
+    "title": "MC UE Management server; Protocol Specification",
+    "withdrawn": false,
+    "link": "https://www.3gpp.org/dynareport/24284.htm",
+    "ftp_latest": "https://www.3gpp.org/ftp/Specs/archive/24_series/24.284/24284-010.zip"
+  },
+  {
+    "type": "TS",
     "no": "24.285",
     "title": "Allowed Closed Subscriber Group (CSG) list; Management Object (MO)",
     "withdrawn": false,

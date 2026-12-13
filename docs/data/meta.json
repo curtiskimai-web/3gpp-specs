@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T09:49:57Z",
+  "updated_at": "2026-12-13T15:27:27Z",
   "series": [
     {
       "series": 21,
@@ -31,11 +31,11 @@
     {
       "series": 24,
       "desc": "Signalling protocols – UE to network (Stage 3)",
-      "total": 220,
-      "ts": 195,
+      "total": 221,
+      "ts": 196,
       "tr": 25,
       "withdrawn": 21,
-      "ftp_found": 198
+      "ftp_found": 199
     },
     {
       "series": 25,
